@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</head>
+<body class="bg-danger">
+    <button type="button" class="btn btn-primary">Primary</button>
+    <button type="button" class="btn btn-secondary">Secondary</button>
+    <button type="button" class="btn btn-success">Success</button>
+    <button type="button" class="btn btn-danger">Danger</button>
+    <button type="button" class="btn btn-warning">Warning</button>
+    <button type="button" class="btn btn-info">Info</button>
+    <button type="button" class="btn btn-light">Light</button>
+    <button type="button" class="btn btn-dark">Dark</button>
+
+
+
+    <table class="table table-bordered border-dark">
+        <thead>
+            <tr>
+            <th colspan="12" class="text-center table-secondary">Sebastian</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="table-danger table-bordered border-dark">
+            <td colspan="6" class="text-center">Sosa</td>
+            <td colspan="6" class="text-center">Martinez</td>
+            </tr>
+            <tr class="table-warning table-bordered border-dark">
+            <td colspan="3" class="text-center">Juan</td>
+            <td colspan="3" class="text-center">Sebastian</td>
+            <td colspan="3" class="text-center">Sosa</td>
+            <td colspan="3" class="text-center">Martinez</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-12 col-md-6 col-lg-12 bg-secondary">una</div>
+            <div class="col-sm-12 col-md-6 col-lg-6 bg-warning">dos</div>
+            <div class="col-sm-12 col-md-6 col-lg-6 bg-success">tres</div>
+            <div class="col-sm-12 col-md-6 col-lg-12 bg-danger">cuatro</div>
+
+        </div>
+    </div>
+
+    <br>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda de Música</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .navbar {
+      background-color: #343a40;
+    }
+    .navbar-brand, .nav-link, .navbar-text {
+      color: #fff !important;
+    }
+    .card img {
+      object-fit: cover;
+      height: 250px;
+    }
+    .form-section {
+      background-color: #ffffff;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">🎵 Tienda de Música</a>
+    </div>
+  </nav>
+
+  <div class="container py-5">
+
+ 
+    <div class="row mb-4">
+      <div class="col-md-6">
+        <label for="artistSelect" class="form-label">Selecciona el artista</label>
+        <select id="artistSelect" class="form-select">
+          <option selected>Elige un artista...</option>
+          <option value="1">Oasis</option>
+          <option value="2">Pink Floyd</option>
+          <option value="3">Muse</option>
+        </select>
+      </div>
+      <div class="col-md-6">
+        <label for="typeSelect" class="form-label">Selecciona el tipo de disco</label>
+        <select id="typeSelect" class="form-select">
+          <option selected>Elige tipo...</option>
+          <option value="vinyl">Vinilo</option>
+          <option value="cd">CD</option>
+        </select>
+      </div>
+    </div>
+
+ 
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+ 
+      <div class="col">
+        <div class="card h-100">
+          <img src="/img/4501871.jpg" class="card-img-top" alt="Oasis">
+          <div class="card-body">
+            <h5 class="card-title">Oasis - Definitely Maybe</h5>
+            <p class="card-text">Álbum debut de Oasis lanzado en 1994. Rock británico icónico.</p>
+            <a href="#" class="btn btn-primary">Ver detalles</a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="/img/7084796.jpg" class="card-img-top" alt="Pink Floyd">
+          <div class="card-body">
+            <h5 class="card-title">Pink Floyd - Dark Side of the Moon</h5>
+            <p class="card-text">Uno de los álbumes más influyentes de todos los tiempos, lanzado en 1973.</p>
+            <a href="#" class="btn btn-primary">Ver detalles</a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="/img/some-years-ago-someone-made-this-super-cool-edit-of-the-v0-xc_4w0PNV6JhY-AVdRAGXrJQsgau_M9tw_QDbTHSIC4.webp" class="card-img-top" alt="Muse">
+          <div class="card-body">
+            <h5 class="card-title">Muse - Simulation Theory</h5>
+            <p class="card-text">Álbum futurista de Muse con sonidos electrónicos y rock alternativo.</p>
+            <a href="#" class="btn btn-primary">Ver detalles</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-5">
+      <div class="col-md-8 offset-md-2">
+        <div class="form-section">
+          <h4>Contacto</h4>
+          <form>
+            <div class="mb-3">
+              <label for="emailInput" class="form-label">Correo electrónico</label>
+              <input type="email" class="form-control" id="emailInput" placeholder="tucorreo@ejemplo.com">
+            </div>
+            <div class="mb-3">
+              <label for="textareaInput" class="form-label">Mensaje</label>
+              <textarea class="form-control" id="textareaInput" rows="3" placeholder="Escribe tu mensaje..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-success">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+</body>
+</html>
